@@ -9741,12 +9741,174 @@ textarea.form-control {
 .footer-logo-link {
     display: inline-block;
 }
-/* Debt Recovery Circular Image */
+/
+/* TEMPORARY RESTORATION OF ORIGINAL PRACTICE AREA */
 
-.practice-area .icon img {
+.ftco-section .practice-area {
+    position: relative;
+    display: block;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+    padding: initial;
+    text-align: center;
+    background: transparent;
+}
+
+.ftco-section .practice-area .icon {
+    position: relative;
+    inset: auto;
+    width: auto;
+    height: auto;
+    margin: initial;
+    padding: initial;
+}
+
+.ftco-section .practice-area .icon img {
+    position: static;
     width: 100px;
     height: 100px;
+    max-width: 100%;
     border-radius: 50%;
     object-fit: cover;
     display: block;
+    margin: 0 auto;
+}
+
+.ftco-section .practice-area::before,
+.ftco-section .practice-area::after {
+    content: none;
+}
+
+.ftco-section .practice-area .btn-custom {
+    display: flex;
+}
+
+/* TEST DESIGN - VISA PRACTICE CARD ONLY */
+
+.practice-card-new {
+    position: relative !important;
+    height: 370px !important;
+    min-height: 370px !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-end !important;
+    align-items: flex-start !important;
+    padding: 18px !important;
+    text-align: left !important;
+    background: #111 !important;
+    border-radius: 5px;
+}
+
+/* Full background image */
+.practice-card-new .icon {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    z-index: 0 !important;
+}
+
+.practice-card-new .icon img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    border-radius: 0 !important;
+}
+
+
+
+
+/* FINAL VISA CARD LAYERING FIX */
+
+.practice-card-new {
+    isolation: isolate !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.practice-card-new .icon {
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 0 !important;
+}
+
+.practice-card-new .icon img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+.practice-card-new::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 1 !important;
+    background: linear-gradient(
+        to bottom,
+        transparent 15%,
+        rgba(0,0,0,0.15) 35%,
+        rgba(0,0,0,0.65) 65%,
+        rgba(0,0,0,0.95) 100%
+    ) !important;
+    pointer-events: none;
+}
+
+.practice-card-new h3,
+.practice-card-new p,
+.practice-card-new .btn-custom {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+
+/* Keep text above the gradient */
+.practice-card-new h3,
+.practice-card-new p,
+.practice-card-new .btn-custom {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+
+/* Heading */
+.practice-card-new h3 {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    color: #fff !important;
+    font-size: 19px !important;
+    font-weight: bold !important;
+    text-align: left !important;
+    margin: 0 0 10px !important;
+}
+
+.practice-card-new h3 a {
+    color: #fff !important;
+}
+
+/* Description */
+.practice-card-new p {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    color: #fff !important;
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    text-align: left !important;
+    margin: 0 0 25px !important;
+}
+
+/* Learn More arrow */
+.practice-card-new .btn-custom {
+    position: absolute !important;
+    left: 18px !important;
+    bottom: 10px !important;
+    z-index: 3 !important;
+    color: #e4c56a !important;
+    background: transparent !important;
 }
