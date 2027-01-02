@@ -9912,3 +9912,32 @@ textarea.form-control {
     color: #e4c56a !important;
     background: transparent !important;
 }
+/* Mobile Team Cards Fix */
+@media (max-width: 767px) {
+
+    .block-2 .flipper {
+        transform: none !important;
+        -webkit-transform: none !important;
+        transform-style: flat !important;
+        -webkit-transform-style: flat !important;
+    }
+
+    .block-2 .front {
+        position: relative !important;
+        display: block !important;
+        transform: none !important;
+        -webkit-transform: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        z-index: 2 !important;
+        min-height: 400px;
+        background-size: cover !important;
+        background-position: center center !important;
+    }
+
+    .block-2 .back {
+        display: none !important;
+        visibility: hidden !important;
+    }
+
+}
